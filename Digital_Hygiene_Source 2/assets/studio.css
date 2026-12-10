@@ -1,0 +1,32 @@
+.studio .journey-step{border:1px solid #ccdbd2!important;background:#fff!important;box-shadow:0 6px 24px #163d3108!important;border-radius:20px!important;margin:14px 0!important}
+.studio .journey-step:before,.studio .journey-step:after,.studio .priority-stage:before,.studio .priority-stage:after{display:none!important}
+.studio .subtask-content{border:0!important;padding:24px!important;margin:0!important}
+.studio .guide-part{border:0!important;padding:0!important;background:transparent!important;box-shadow:none!important}
+.studio .guide-part[hidden]{display:none!important}
+.studio-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.studio-tab{font:inherit;font-size:14px;border:1px solid #c9d8ce;background:#f3f7f1;color:#214b3e;padding:12px 16px;border-radius:12px;cursor:pointer}
+.studio-tab[aria-pressed=true]{background:#194d3d;color:white;border-color:#194d3d}
+.studio .guide-instructions{padding-left:24px;line-height:1.75;font-size:17px}
+.studio .guide-instructions li{margin-bottom:18px}
+.studio .priority-stage{border:0!important;background:none!important;padding:20px 0!important}
+.studio .route-overview,.studio .today-panel,.studio .knowledge-panel{background:#f6faf4!important;box-shadow:none!important;border:1px solid #ceded0!important}
+.studio .part-check{background:#ecf5e7!important;border:0!important;border-radius:14px;padding:20px!important}
+.studio .step-summary-copy b{font-size:19px!important}
+.studio .step-summary-copy em{font-style:normal!important}
+@media(max-width:600px){.studio .subtask-content{padding:16px!important}.studio-tab{width:100%;text-align:left}.studio .guide-instructions{font-size:16px}}
+
+.studio .guide-preparation{margin:0 0 20px;border:1px solid #d5e0d9;background:#f6faf6;border-radius:12px;padding:12px 16px}
+.studio .guide-preparation summary{font-size:15px;cursor:pointer}
+.studio button:focus-visible,.studio summary:focus-visible{outline:3px solid #527c67;outline-offset:4px}
+.studio .step-summary-copy,.studio .remaining-time{min-width:0;overflow-wrap:anywhere}
+.studio .subtask-content .guide-instructions{max-width:76ch}
+.studio .journey-step[open]{border-color:#85aa95!important;box-shadow:0 12px 36px #163d3110!important}
+.studio .route-tracker{padding-bottom:max(12px,env(safe-area-inset-bottom))}
+.studio .guide-part .part-check{font-size:16px;line-height:1.55}
+@media(max-width:600px){.studio .result-top h1{font-size:clamp(28px,7vw,40px)}.studio .route-overview-top{display:block}.studio .remaining-time{margin-top:24px}.studio .remaining-time strong{font-size:24px}.studio .step-summary-copy b{font-size:17px!important}.studio .studio-tabs{gap:6px}.studio .route-tracker{flex-wrap:wrap;gap:8px}.studio .guide-instructions li{margin-bottom:14px}.studio .priority-map{gap:10px}}
+@media(prefers-reduced-motion:reduce){.studio *{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.studio .guide-part>summary[hidden]{display:none!important}
+.studio .result{padding-bottom:150px}
+.studio .priority-stop p,.studio .route-progress p{font-size:14px!important;line-height:1.55}
+.studio .route-overview-top>div>p,.studio .today-panel>p{font-size:16px!important;line-height:1.6}

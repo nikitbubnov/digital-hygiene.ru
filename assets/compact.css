@@ -1,0 +1,6 @@
+.compact-quiz fieldset.confirm-control{margin-block:1rem;padding:1rem;min-inline-size:0}
+.compact-quiz fieldset select{display:block;width:100%;margin-top:.7rem;white-space:normal}
+.compact-group .confirm-control{background:rgba(255,255,255,.32)}
+.compact-quiz .wizard-actions{flex-wrap:wrap;gap:.65rem}
+.compact-quiz .wizard-actions .text-button{white-space:normal}
+.compact-quiz details{margin:.65rem 0}
